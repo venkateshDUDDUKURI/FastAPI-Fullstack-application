@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.pyt
+*.pyo
+*.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+.python-version
+venv/
+ENV/
+env/
+.env
+*.sqlite3
+
+# FastAPI / Uvicorn
+*.log
+
+# Node / frontend
+node_modules/
+pm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+/dist
+/.vite
+/.turbo
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+*.swp
+*~
